@@ -1,6 +1,6 @@
 This part will introduce the basic usage of the PANEL Fiji/ImageJ plugin.
 
-There is one .jar file in the PANELJ folder: PANELJ_-0.2.5.jar.
+There is one .jar file in the PANELJ folder: [PANELJ_-0.2.5.jar](https://github.com/WeisongZhao/PANELJ/blob/main/PANELJ_-0.2.5.jar).
 
 - Installation: Add the PANELJ_-0.2.5.jar to your Fiji/ImageJ Plugin folder as usual and it will show up in Plugin -> PANELJ:
 
