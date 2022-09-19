@@ -6,7 +6,7 @@
 There are only two parameters should be adjusted according to your data and specific usage.
 
 -Background intensity (8bit scale, 0~255): This parameter should be selected to remove background area calculation but avoiding to overfilter the image content.
-- Skip: We can skip 2~4 pixels for each rolling operation to accelerate the mapping calculation 4~16 times.
+- Skip: We can skip `2~4` pixels for each rolling operation to accelerate the mapping calculation `4~16` times.
 
 
 ## Examples
